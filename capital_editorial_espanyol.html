@@ -282,6 +282,7 @@ svg#mapa[viewBox] { width: 100%; height: 100%; }   /* només mapes amb viewBox, 
 .fila-lider.esp { background: #E3D8F7; }
 .targeta.ver { --accent: #E3DE3A; background: #FFFD8F; }
 .targeta.ver .t-fletxa { background: #fff; }
+.targeta.ver:hover .t-fletxa, .targeta.ver:focus-visible .t-fletxa { background: var(--text); color: #fff; }
 .trio.horitz { grid-template-rows: none; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .trio.horitz .targeta.petita { grid-template-columns: 1fr; justify-items: center; align-content: center; row-gap: 3px; padding: 4px 6px; text-align: center; }
 .trio.horitz .t-cap { justify-content: center; }
@@ -681,10 +682,12 @@ const PROPIETAT = [
     tip: '<b>Planeta</b><br>Editorial Planeta SAU té el domicili a Barcelona, però el grup té la seu social a Madrid des del 2017.<br>Grupo Planeta és la 21a editorial del món: 1.100 M$ el 2024. El 2025 va facturar 2.200 M€, el 25% en el negoci editorial.' },
   { emp: 'Penguin Random House', vendes: '250,3 M€', on: [['cat', 'Barcelona']], qui: 'Bertelsmann (Alemanya), 100%',
     tip: '<b>Penguin Random House Grupo Editorial</b><br>Té la seu a Barcelona i és 100% de Bertelsmann, el primer grup editorial del món al rànquing del 2026.' },
-  { emp: 'Anagrama', on: [['cat', 'Barcelona']], qui: 'Feltrinelli (Itàlia)',
-    tip: '<b>Anagrama</b><br>Figura com a Feltrinelli Anagrama Editores, del grup italià Feltrinelli.' },
-  { emp: 'Santillana', on: [['mad', 'Madrid']], qui: 'Prisa (Espanya) a l\'Amèrica; Sanoma (Finlàndia) a Espanya, des del 2020',
-    tip: '<b>Santillana</b><br>La de Prisa va facturar 466 M€ el 2025, gairebé tot a l\'Amèrica Llatina: el Brasil, Mèxic i Colòmbia sumen el 69,2%. És el gran grup espanyol a l\'Amèrica i no és de Barcelona.<br>Santillana España és de la finlandesa Sanoma des del 2020.' }
+  { emp: 'Anaya', vendes: '126,6 M€', on: [['mad', 'Madrid']], qui: 'Hachette Livre (França)',
+    tip: '<b>Comercial Grupo Anaya</b><br>Té el domicili a Madrid. Grupo Anaya és de Hachette Livre, del grup francès Lagardère, des del 2004.' },
+  { emp: 'Sanoma Educación', vendes: '106,1 M€', on: [['mad', 'Madrid']], qui: 'Sanoma (Finlàndia)',
+    tip: '<b>Sanoma Educación</b><br>Té el domicili a Madrid i és del grup finlandès Sanoma, que el 2020 va comprar Santillana España a Prisa.<br>La Santillana de Prisa, que va facturar 466 M€ el 2025, ven gairebé tot a l\'Amèrica Llatina.' },
+  { emp: 'Aranzadi La Ley', vendes: '64,3 M€', on: [['mad', 'Madrid']], qui: 'Karnov (Suècia)',
+    tip: '<b>Aranzadi La Ley</b><br>Editorial jurídica amb domicili a Madrid. Neix el 2022, quan el grup suec Karnov compra Aranzadi a Thomson Reuters i La Ley a Wolters Kluwer.' }
 ];
 
 // Bloc 4. Comercio Interior 2025, taula 101 (M€). Quota del territori que lidera cada matèria
